@@ -22,8 +22,6 @@ pytest
 
 `--seed` fixes the piece sequence. Omit it and the window picks a seed and prints it. `R` restarts that same seed. The benchmark flag `--seeds` defaults to 20 (seeds 0–19) and `--max-pieces` defaults to 10,000.
 
-On this machine `python` may be the Microsoft Store alias. `py -3.15 main.py` is the same command against the installed interpreter.
-
 ## Window
 
 The window is a grid and a side panel. There is no next-piece box, hold, sound, or menu.
