@@ -88,7 +88,7 @@ On every seed, pieces placed rank heuristic, then height-only, then random. Heur
 
 ## Limits
 
-This is one ply. The next piece is unknown, so the search cannot set up a well for it. Multi-ply search, Monte Carlo tree search, reinforcement learning, and a search over these weights stay later.
+This is one ply. The next piece is unknown, so the search cannot set up a well for it.
 
 Bumpiness treats a stack against the wall as smoother than the same stack in the center. A height-4 stack in column 0 has `B = 4`. The same stack in column 5 has `B = 8`. That is why an opening O on seed 4 goes in column 0.
 
